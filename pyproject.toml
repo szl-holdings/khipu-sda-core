@@ -13,7 +13,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "khipu-sda-core"
-version = "0.1.1"
+version = "0.1.2"
 description = "Clean-room anomaly/SDA core engine (szl_mosaic)."
 readme = "README.md"
 urls = { Source = "https://github.com/szl-holdings/khipu-sda-core", Repository = "https://github.com/szl-holdings/khipu-sda-core", Homepage = "https://a-11-oy.com" }
@@ -27,6 +27,10 @@ dependencies = [
     "matplotlib>=3.11.2",
     "sgp4>=2.27",
 ]
+
+
+[project.urls]
+Hugging Face = "https://huggingface.co/SZLHOLDINGS"
 
 [project.optional-dependencies]
 # The base installation exercises the NumPy PCA and local unsigned-receipt paths.
