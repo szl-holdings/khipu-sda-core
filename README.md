@@ -35,6 +35,10 @@ bounded-confidence** advisory.
 
 ---
 
+## Scope and data boundary
+
+The repository clean-rooms publicly described Mosaic capability only; no proprietary Mosaic code, assets, or internals were seen, copied, or referenced. The excerpt does not state whether the repository is non-clinical or synthetic-only, or whether PHI or patient data are accepted. These properties are UNKNOWN.
+
 ## CLEAN-ROOM STATEMENT (read first)
 
 This engine is **inspired by the publicly described CAPABILITY** of True Anomaly
@@ -189,6 +193,15 @@ first opinion, and valid receipts remain advisory and unsigned.
 ## §3.0 SDA verdict envelope (the frozen interface contract)
 
 `evaluate(track, core, calib_scores, stage=...) -> envelope`:
+
+## What this is NOT
+
+- The orbital-SDA / Threat-Warning extension is roadmap-toward-operational.
+- The orbital screen is SCREENING-GRADE, not P_c/covariance-grade, and screens a small TLE catalog.
+- Verdict provenance receipts are UNSIGNED.
+- Λ is Conjecture 1 and advisory, never green or a theorem.
+- The Khipu 3-of-4 quorum is Conjecture 2 and proposed.
+- alibi-detect (BSL-1.1) is deliberately excluded.
 
 ```jsonc
 {
